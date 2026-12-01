@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lovebook: un rincón para descubrir libros, películas, anime y aprender algo nuevo.">
+  <title>Lovebook — descubre algo que amar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Lovebook inicio"><span class="brand-mark">♡</span> lovebook<span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#explorar">Explorar</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#club">El club</a>
+    </nav>
+    <a class="nav-cta" href="#registro">Crear cuenta <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UN UNIVERSO PARA CURIOSOS</p>
+        <h1>Encuentra tu<br><em>próxima obsesión.</em></h1>
+        <p class="hero-text">Libros que te atrapan, películas que se quedan contigo, anime que te inspira y pequeñas cosas nuevas por aprender.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#explorar">Explorar Lovebook <span>↗</span></a>
+          <a class="text-link" href="#categorias">Conoce las categorías <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>Un espacio para alimentar tu curiosidad,<br>una página a la vez.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de libros y una taza">
+        <div class="sun-shape"></div>
+        <div class="floating-label label-one">LEE · MIRA · APRENDE</div>
+        <div class="book book-back"><span>THE ART<br>OF NOTICING</span></div>
+        <div class="book book-mid"><span>un mundo<br>de historias</span></div>
+        <div class="book book-front"><span>LOVE<br>BOOK</span><small>vol. 01</small></div>
+        <div class="cup"><span>♡</span></div>
+        <div class="sparkle sparkle-a">✳</div><div class="sparkle sparkle-b">✦</div>
+        <div class="art-caption">tu próxima historia<br>empieza aquí.</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Temas de Lovebook">
+      <div>GOOD STORIES, GOOD DAYS <span>✳</span> IDEAS TO KEEP <span>✳</span> LITTLE THINGS TO LEARN <span>✳</span> GOOD STORIES, GOOD DAYS <span>✳</span></div>
+    </section>
+
+    <section class="section intro-section" id="categorias">
+      <div>
+        <p class="eyebrow">UN LUGAR, MUCHAS POSIBILIDADES</p>
+        <h2>¿Qué te gustaría<br><em>descubrir hoy?</em></h2>
+      </div>
+      <p class="section-aside">Sigue tu curiosidad. Puedes venir por una recomendación y terminar aprendiendo algo que no sabías que necesitabas.</p>
+    </section>
+
+    <section class="category-grid" id="explorar">
+      <a class="category-card card-books" href="#coleccion" data-category="Libros">
+        <span class="card-number">01 / LEER</span><span class="category-icon">✎</span>
+        <span class="category-title">Libros</span><span class="category-desc">Historias para perderte y encontrarte.</span><span class="card-arrow">↗</span>
+      </a>
+      <a class="category-card card-movies" href="#coleccion" data-category="Películas">
+        <span class="card-number">02 / MIRAR</span><span class="category-icon">◷</span>
+        <span class="category-title">Películas</span><span class="category-desc">Un buen plan empieza con “¿qué vemos?”.</span><span class="card-arrow">↗</span>
+      </a>
+      <a class="category-card card-anime" href="#coleccion" data-category="Anime">
+        <span class="card-number">03 / IMAGINAR</span><span class="category-icon">✧</span>
+        <span class="category-title">Anime</span><span class="category-desc">Otros mundos, nuevas perspectivas.</span><span class="card-arrow">↗</span>
+      </a>
+      <a class="category-card card-learn" href="#coleccion" data-category="Aprender">
+        <span class="card-number">04 / CRECER</span><span class="category-icon">☼</span>
+        <span class="category-title">Aprender</span><span class="category-desc">Ideas pequeñas que abren grandes puertas.</span><span class="card-arrow">↗</span>
+      </a>
+    </section>
+
+    <section class="collection-section" id="coleccion">
+      <div class="collection-heading">
+        <div><p class="eyebrow">UNA SELECCIÓN PARA EMPEZAR</p><h2>La estantería <em>de hoy.</em></h2></div>
+        <div class="collection-tools">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar algo..." aria-label="Buscar recomendaciones"></label>
+          <select id="categoryFilter" aria-label="Filtrar por categoría">
+            <option value="Todas">Todo</option><option>Libros</option><option>Películas</option><option>Anime</option><option>Aprender</option>
+          </select>
+        </div>
+      </div>
+      <div class="item-grid" id="itemGrid">
+        <article class="item-card" data-category="Libros" data-search="el principito libro imaginación amistad">
+          <div class="item-cover cover-book"><span>ANTOINE DE<br>SAINT-EXUPÉRY</span><strong>El<br>Principito</strong><small>una historia para mirar con el corazón</small></div>
+          <div class="item-meta"><span>LIBROS · FICCIÓN</span><button class="save-button" aria-label="Guardar El Principito" aria-pressed="false">♡</button></div>
+          <h3>El Principito</h3><p>Una lectura breve sobre la amistad, la imaginación y lo esencial.</p>
+        </article>
+        <article class="item-card" data-category="Películas" data-search="amelie pelicula cine paris creatividad">
+          <div class="item-cover cover-movie"><span>UNA PELÍCULA PARA SENTIR BONITO</span><strong>Amélie</strong><small>le fabuleux destin</small></div>
+          <div class="item-meta"><span>PELÍCULAS · CINE</span><button class="save-button" aria-label="Guardar Amélie" aria-pressed="false">♡</button></div>
+          <h3>Amélie</h3><p>Una invitación a encontrar magia en los detalles cotidianos.</p>
+        </article>
+        <article class="item-card" data-category="Anime" data-search="la princesa mononoke anime naturaleza aventura">
+          <div class="item-cover cover-anime"><span>STUDIO GHIBLI · ANIME</span><strong>La princesa<br>Mononoke</strong><small>entre el bosque y la humanidad</small></div>
+          <div class="item-meta"><span>ANIME · AVENTURA</span><button class="save-button" aria-label="Guardar La princesa Mononoke" aria-pressed="false">♡</button></div>
+          <h3>La princesa Mononoke</h3><p>Una historia que invita a pensar nuestra relación con la naturaleza.</p>
+        </article>
+        <article class="item-card" data-category="Aprender" data-search="pensamiento crítico aprender curiosidad preguntas">
+          <div class="item-cover cover-learn"><span>UNA IDEA NUEVA</span><strong>El arte de<br>preguntar</strong><small>curiosidad para todos los días</small></div>
+          <div class="item-meta"><span>APRENDER · IDEAS</span><button class="save-button" aria-label="Guardar El arte de preguntar" aria-pressed="false">♡</button></div>
+          <h3>El arte de preguntar</h3><p>Prueba a observar un tema desde tres preguntas distintas.</p>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No encontramos resultados. Prueba con otra búsqueda. ♡</p>
+    </section>
+
+    <section class="quote-section" id="club">
+      <span class="quote-mark">“</span>
+      <blockquote>No tienes que saberlo todo.<br><em>Solo seguir teniendo curiosidad.</em></blockquote>
+      <p>LOVEBOOK MANIFESTO · N.º 001</p>
+    </section>
+
+<section class="newsletter-section" id="registro">
+  <div>
+    <p class="eyebrow">BIENVENIDO A LOVEBOOK</p>
+    <h2>Tu espacio para <em>descubrir.</em></h2>
+    <p>Crea tu cuenta y comienza a guardar tus descubrimientos favoritos.</p>
+  </div>
+
+  <form id="registerForm" class="newsletter-form">
+    <label for="nombreRegistro">Tu nombre</label>
+    <input
+      type="text"
+      id="nombreRegistro"
+      placeholder="¿Cómo te llamas?"
+      autocomplete="name"
+      required
+    >
+
+    <label for="correoRegistro">Correo electrónico</label>
+    <input
+      type="email"
+      id="correoRegistro"
+      placeholder="hola@ejemplo.com"
+      autocomplete="email"
+      required
+    >
+
+    <label for="passwordRegistro">Crea una contraseña</label>
+    <input
+      type="password"
+      id="passwordRegistro"
+      placeholder="Mínimo 8 caracteres"
+      minlength="8"
+      autocomplete="new-password"
+      required
+    >
+
+    <button class="button button-dark" type="submit">
+      Crear mi cuenta ↗
+    </button>
+
+    <small id="registerMessage" role="status" aria-live="polite">
+      Únete a nuestra comunidad de curiosos.
+    </small>
+  </form>
+</section>
+
+    <section class="newsletter-section" id="newsletter">
+      <div><p class="eyebrow">UNA CARTITA DE VEZ EN CUANDO</p><h2>Alimenta tu <em>curiosidad.</em></h2><p>Ideas, recomendaciones y descubrimientos para llenar tu estantería mental.</p></div>
+      <form id="newsletterForm" class="newsletter-form">
+        <label for="emailInput">Tu correo electrónico</label>
+        <div class="email-row"><input id="emailInput" type="email" placeholder="hola@ejemplo.com" required><button class="button button-dark" type="submit">Quiero unirme ↗</button></div>
+        <small id="formMessage">Demo visual: el formulario todavía no guarda correos.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">♡</span> lovebook<span class="brand-dot">.</span></a><span>Hecho para mentes curiosas.</span><span>© 2026 LOVEBOOK</span></footer>
+</body>
+</html>
